@@ -4,8 +4,8 @@ This page facilitates the creation of a character by providing the user with inf
 ### Creation Form
     <form method="get" action="/save" ng-submit="controller.savedata()" id="creationFormElement">
         <div class="form-group creationFormDiv">
-            <label for="Class" class="formLabel"><a ng-click="controller.jumpTo(controller.class)" id="raceselect">
-                <i class="fa fa-cog spinIcon1" ></i></a> Class</label>
+            <label for="Class" class="formLabel"><a ng-click="controller.jumpTo(controller.class)"
+ id="raceselect"><i class="fa fa-cog spinIcon1" ></i></a> Class</label>
             <select class="form-control creationFormInput" id="Class" ng-model="controller.class">
                 <option title="Rage, Unarmored Defense">Barbarian</option>
                 <option title="Bardic Inspiration, Spells">Bard</option>
@@ -22,8 +22,8 @@ This page facilitates the creation of a character by providing the user with inf
             </select>
         </div>
         <div class="form-group creationFormDiv">
-            <label for="Race" class="formLabel"><a ng-click="controller.jumpTo(controller.race)" id="raceselect">
-                <i class="fa fa-user-circle-o spinIcon2"></i></a> Race</label>
+            <label for="Race" class="formLabel"><a ng-click="controller.jumpTo(controller.race)"
+ id="raceselect"><i class="fa fa-user-circle-o spinIcon2"></i></a> Race</label>
             <select class="form-control creationFormInput" id="Race" ng-model="controller.race">
                 <option title="+2 Con">Dwarf</option>
                 <option title="+2 Dex">Elf</option>
@@ -62,5 +62,6 @@ This page facilitates the creation of a character by providing the user with inf
                 <option title="Sleight of Hand, Stealth">Urchin</option>
             </select>
         </div>
-        <button type="submit" class="btn btn-default btn-success btn-lg btn-block" id="creationFormSubmit">Create</button>
+        <button type="submit" class="btn btn-default btn-success btn-lg btn-block"
+        id="creationFormSubmit">Create</button>
     </form>
